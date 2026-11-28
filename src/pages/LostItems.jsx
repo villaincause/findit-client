@@ -9,11 +9,11 @@ import PreviewableImage from '../components/PreviewableImage';
 const CATEGORY_FILTERS = [
   { label: 'All Items', values: [] },
   { label: 'Electronics', values: ['Electronics'] },
-  { label: 'Bags', values: ['Bags'] },
+  { label: 'Bags', values: ['Bags', 'Bags & Backpacks'] },
   { label: 'Jewelry', values: ['Jewelry'] },
-  { label: 'Accessories', values: ['Accessories'] },
-  { label: 'IDs & Keys', values: ['Wallets & IDs', 'Keys'] },
-  { label: 'Books & Other', values: ['Books & Stationery', 'Other'] },
+  { label: 'Accessories', values: ['Accessories', 'Clothing & Accessories'] },
+  { label: 'IDs & Keys', values: ['IDs & Keys', 'Wallets & IDs', 'IDs', 'Keys'] },
+  { label: 'Books & Other', values: ['Books & Other', 'Books & Notes', 'Books & Stationery', 'Books', 'Other'] },
 ];
 
 export default function LostItems() {

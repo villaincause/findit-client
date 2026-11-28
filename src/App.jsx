@@ -12,6 +12,7 @@ import ItemDetail from './pages/ItemDetail';
 import Dashboard from './pages/Dashboard';
 import Notifications from './pages/Notifications';
 import Settings from './pages/Settings';
+import ForgotPassword from './pages/ForgotPassword';
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
             <Route path="/register" element={<Register />} />
             <Route path="/lost" element={<LostItems />} />
             <Route path="/found" element={<FoundItems />} />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route
               path="/post"
               element={

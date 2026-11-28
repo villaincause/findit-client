@@ -106,7 +106,8 @@ export default function Login() {
 
             <Link
               to="/forgot-password"
-              className="text-sm text-[#2B7FFF] hover:underline"
+              state={{ email }}
+              className="text-sm font-medium text-[#2B7FFF] hover:underline"
             >
               Forgot password?
             </Link>
