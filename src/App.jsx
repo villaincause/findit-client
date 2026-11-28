@@ -8,6 +8,10 @@ import Register from './pages/Register';
 import ReportItem from './pages/ReportItem';
 import FoundItems from './pages/FoundItems';
 import LostItems from './pages/LostItems';
+import ItemDetail from './pages/ItemDetail';
+import Dashboard from './pages/Dashboard';
+import Notifications from './pages/Notifications';
+import Settings from './pages/Settings';
 
 export default function App() {
   return (
@@ -30,12 +34,34 @@ export default function App() {
               }
             />
             <Route
+              path="/items/:id"
+              element={
+                <ProtectedRoute>
+                  <ItemDetail />
+                </ProtectedRoute>
+              }
+            />
+            <Route
               path="/dashboard"
               element={
                 <ProtectedRoute>
-                  <div className="max-w-6xl mx-auto px-6 py-12 text-center text-base text-gray-600">
-                    Dashboard — share Figma design next
-                  </div>
+                  <Dashboard />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/notifications"
+              element={
+                <ProtectedRoute>
+                  <Notifications />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/settings"
+              element={
+                <ProtectedRoute>
+                  <Settings />
                 </ProtectedRoute>
               }
             />

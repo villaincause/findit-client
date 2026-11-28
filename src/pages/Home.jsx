@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Plus, Search, ShieldCheck } from 'lucide-react';
 import Footer from '../components/Footer';
+import PreviewableImage from '../components/PreviewableImage';
 
 export default function Home() {
   return (

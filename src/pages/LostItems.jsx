@@ -4,6 +4,7 @@ import { Plus, Search } from 'lucide-react';
 import api from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import Footer from '../components/Footer';
+import PreviewableImage from '../components/PreviewableImage';
 
 const CATEGORY_FILTERS = [
   { label: 'All Items', values: [] },
@@ -161,10 +162,10 @@ export default function LostItems() {
                     {/* 400 x 300 Image / Placeholder */}
                     <div className="aspect-[4/3] w-full bg-[#D1D5DB] overflow-hidden flex items-center justify-center">
                       {item.image_url ? (
-                        <img
+                        <PreviewableImage
                           src={item.image_url}
                           alt={item.title}
-                          className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200"
+                          title={item.title}
                         />
                       ) : (
                         <span className="text-3xl font-medium text-gray-500 select-none">
