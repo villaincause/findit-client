@@ -97,17 +97,17 @@ export default function ReportItem() {
 
   return (
     <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col justify-between">
-      <main className="w-full max-w-[680px] mx-auto px-4 sm:px-6 pt-12 pb-20">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+      <main className="w-full max-w-[680px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-14 sm:pb-20">
+        <div className="mb-6 sm:mb-8">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
             Report an Item
           </h1>
-          <p className="text-base text-gray-500 mt-1.5">
+          <p className="text-sm sm:text-base text-gray-500 mt-1.5">
             Please provide as much detail as possible to help with identification.
           </p>
         </div>
 
-        <div className="bg-white rounded-xl border border-gray-200 p-6 sm:p-8">
+        <div className="bg-white rounded-xl border border-gray-200 p-5 sm:p-8">
           {error && (
             <div className="mb-6 p-3.5 rounded-lg bg-red-50 border border-red-200 text-sm text-red-600">
               {error}
@@ -116,11 +116,11 @@ export default function ReportItem() {
 
           <form onSubmit={handleSubmit} className="space-y-6">
             {/* Lost / Found Toggle Tabs */}
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
               <button
                 type="button"
                 onClick={() => setType('lost')}
-                className={`rounded-lg py-3 px-4 text-base font-medium border transition-colors cursor-pointer ${
+                className={`rounded-lg py-2.5 px-2.5 sm:py-3 sm:px-4 text-sm sm:text-base font-medium border transition-colors cursor-pointer ${
                   type === 'lost'
                     ? 'bg-[#2B7FFF] border-[#2B7FFF] text-white'
                     : 'bg-white border-gray-200 text-gray-700 hover:bg-gray-50'
@@ -131,7 +131,7 @@ export default function ReportItem() {
               <button
                 type="button"
                 onClick={() => setType('found')}
-                className={`rounded-lg py-3 px-4 text-base font-medium border transition-colors cursor-pointer ${
+                className={`rounded-lg py-2.5 px-2.5 sm:py-3 sm:px-4 text-sm sm:text-base font-medium border transition-colors cursor-pointer ${
                   type === 'found'
                     ? 'bg-[#2B7FFF] border-[#2B7FFF] text-white'
                     : 'bg-white border-gray-200 text-gray-700 hover:bg-gray-50'
@@ -310,17 +310,17 @@ export default function ReportItem() {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex items-center justify-end gap-3 pt-2">
+            <div className="flex flex-col-reverse sm:flex-row sm:items-center justify-end gap-3 pt-2">
               <Link
                 to="/dashboard"
-                className="rounded-lg border border-gray-200 bg-white hover:bg-gray-50 px-5 py-2.5 text-base font-medium text-gray-600 transition-colors"
+                className="w-full sm:w-auto text-center rounded-lg border border-gray-200 bg-white hover:bg-gray-50 px-5 py-2.5 text-base font-medium text-gray-600 transition-colors"
               >
                 Cancel
               </Link>
               <button
                 type="submit"
                 disabled={submitting}
-                className="rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-6 py-2.5 text-base font-medium text-white transition-colors disabled:opacity-60 cursor-pointer"
+                className="w-full sm:w-auto rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-6 py-2.5 text-base font-medium text-white transition-colors disabled:opacity-60 cursor-pointer"
               >
                 {submitting ? 'Submitting...' : 'Submit Report'}
               </button>

@@ -35,19 +35,19 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col items-center pt-20 sm:pt-28 pb-16 px-4">
+    <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col items-center pt-10 sm:pt-28 pb-12 sm:pb-16 px-4">
       {/* Heading outside card */}
-      <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+      <div className="text-center mb-6 sm:mb-8">
+        <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
           Welcome Back
         </h1>
-        <p className="text-base text-gray-500 mt-1.5">
+        <p className="text-sm sm:text-base text-gray-500 mt-1.5">
           Sign in to continue to FINDIT
         </p>
       </div>
 
       {/* Main Card */}
-      <div className="w-full max-w-[460px] bg-white rounded-xl border border-gray-200 shadow-sm p-8 sm:p-9">
+      <div className="w-full max-w-[460px] bg-white rounded-xl border border-gray-200 shadow-sm p-6 sm:p-9">
         {error && (
           <div className="mb-5 p-3 rounded-lg bg-red-50 border border-red-200 text-sm text-red-600">
             {error}

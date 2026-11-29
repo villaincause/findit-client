@@ -140,12 +140,12 @@ export default function Dashboard() {
 
   return (
     <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col justify-between">
-      <main className="w-full max-w-7xl mx-auto px-6 sm:px-10 pt-10 pb-20">
-        <div className="flex flex-col lg:flex-row items-start gap-8">
+      <main className="w-full max-w-7xl mx-auto px-4 sm:px-10 pt-8 sm:pt-10 pb-14 sm:pb-20">
+        <div className="flex flex-col lg:flex-row items-start gap-6 sm:gap-8">
           {/* ================================================================
               LEFT PROFILE SIDEBAR CARD
               ================================================================ */}
-          <aside className="w-full lg:w-[290px] shrink-0 bg-white rounded-xl border border-gray-200 p-6">
+          <aside className="w-full lg:w-[290px] shrink-0 bg-white rounded-xl border border-gray-200 p-5 sm:p-6">
             <div className="w-20 h-20 rounded-full bg-[#2B7FFF] text-white text-2xl font-bold flex items-center justify-center mx-auto overflow-hidden select-none">
               {user?.avatar_url ? (
                 <img
@@ -217,9 +217,9 @@ export default function Dashboard() {
           {/* ================================================================
               RIGHT MAIN CONTENT CARD: YOUR REPORTED ITEMS
               ================================================================ */}
-          <section className="flex-1 w-full bg-white rounded-xl border border-gray-200 p-6 sm:p-8">
+          <section className="flex-1 w-full bg-white rounded-xl border border-gray-200 p-4 sm:p-8">
             <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-              <h1 className="text-2xl font-bold text-gray-900 tracking-tight">
+              <h1 className="text-xl sm:text-2xl font-bold text-gray-900 tracking-tight">
                 Your Reported Items
               </h1>
               <Link
@@ -282,7 +282,7 @@ export default function Dashboard() {
                                 title: item.title,
                               })
                             }
-                            className="group relative w-24 h-20 sm:w-28 sm:h-24 bg-[#D1D5DB] rounded-lg overflow-hidden flex items-center justify-center shrink-0 cursor-pointer"
+                            className="group relative w-20 h-20 sm:w-28 sm:h-24 bg-[#D1D5DB] rounded-lg overflow-hidden flex items-center justify-center shrink-0 cursor-pointer"
                             title="Preview image"
                           >
                             <img
@@ -297,7 +297,7 @@ export default function Dashboard() {
                         ) : (
                           <Link
                             to={`/items/${item.id}`}
-                            className="w-24 h-20 sm:w-28 sm:h-24 bg-[#D1D5DB] rounded-lg overflow-hidden flex items-center justify-center shrink-0"
+                            className="w-20 h-20 sm:w-28 sm:h-24 bg-[#D1D5DB] rounded-lg overflow-hidden flex items-center justify-center shrink-0"
                           >
                             <span className="text-sm font-medium text-gray-500 select-none">
                               400 &times; 300
@@ -341,12 +341,12 @@ export default function Dashboard() {
                       </div>
 
                       {/* Right: Date + Status Pill + Quick Actions */}
-                      <div className="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-3 sm:pt-0 border-gray-100">
+                      <div className="flex flex-wrap sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 shrink-0 border-t sm:border-t-0 pt-3 sm:pt-0 border-gray-100">
                         <span className="text-sm text-gray-500">
                           {item.date_occurred}
                         </span>
 
-                        <div className="flex items-center gap-2 mt-0 sm:mt-2">
+                        <div className="flex flex-wrap items-center gap-2 mt-0 sm:mt-2">
                           {renderStatusPill(item)}
 
                           <button

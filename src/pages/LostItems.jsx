@@ -64,31 +64,31 @@ export default function LostItems() {
 
   return (
     <div className="min-h-[calc(100vh-4rem)] bg-white flex flex-col justify-between">
-      <main className="w-full max-w-7xl mx-auto px-6 sm:px-10 pt-10 pb-20">
+      <main className="w-full max-w-7xl mx-auto px-4 sm:px-10 pt-8 sm:pt-10 pb-14 sm:pb-20">
         {/* Top Title & Action Row */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 sm:mb-8">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
             Lost Items
           </h1>
 
           <Link
             to="/post?type=lost"
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-5 py-2.5 text-base font-medium text-white transition-colors self-start sm:self-auto"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-4 py-2 sm:px-5 sm:py-2.5 text-sm sm:text-base font-medium text-white transition-colors self-start sm:self-auto"
           >
-            <Plus className="w-5 h-5" />
+            <Plus className="w-4 h-4 sm:w-5 sm:h-5" />
             <span>Report Lost Item</span>
           </Link>
         </div>
 
         {/* Single-Line Search Input & Category Pills */}
-        <div className="flex flex-col xl:flex-row xl:items-center gap-4 mb-10">
+        <div className="flex flex-col xl:flex-row xl:items-center gap-4 mb-8 sm:mb-10">
           <div className="relative w-full xl:w-[320px] shrink-0">
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search lost items..."
-              className="w-full rounded-lg border border-gray-200 bg-white pl-4 pr-10 py-2.5 text-base text-gray-900 placeholder:text-gray-400 focus:border-[#2B7FFF] focus:outline-none"
+              className="w-full rounded-lg border border-gray-200 bg-white pl-4 pr-10 py-2.5 text-sm sm:text-base text-gray-900 placeholder:text-gray-400 focus:border-[#2B7FFF] focus:outline-none"
             />
             <Search className="w-4 h-4 text-gray-700 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
           </div>
@@ -101,7 +101,7 @@ export default function LostItems() {
                   key={filter.label}
                   type="button"
                   onClick={() => setSelectedFilter(filter.label)}
-                  className={`rounded-lg px-3.5 py-2 text-base font-medium whitespace-nowrap transition-colors cursor-pointer ${
+                  className={`rounded-lg px-3 py-1.5 sm:px-3.5 sm:py-2 text-sm sm:text-base font-medium whitespace-nowrap transition-colors cursor-pointer ${
                     isSelected
                       ? 'bg-[#2B7FFF] text-white'
                       : 'bg-[#F3F4F6] text-gray-700 hover:bg-gray-200/80'

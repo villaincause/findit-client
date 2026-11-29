@@ -189,27 +189,27 @@ export default function Settings() {
 
   return (
     <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col justify-between">
-      <main className="w-full max-w-5xl mx-auto px-6 sm:px-10 pt-10 pb-20">
+      <main className="w-full max-w-5xl mx-auto px-4 sm:px-10 pt-8 sm:pt-10 pb-14 sm:pb-20">
         {/* Page Header */}
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+        <div className="mb-6 sm:mb-8">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
             Settings
           </h1>
-          <p className="text-base text-gray-500 mt-1.5">
+          <p className="text-sm sm:text-base text-gray-500 mt-1.5">
             Manage your account preferences and settings
           </p>
         </div>
 
-        <div className="flex flex-col md:flex-row items-start gap-7">
+        <div className="flex flex-col md:flex-row items-start gap-5 sm:gap-7">
           {/* ================================================================
               LEFT NAVIGATION SIDEBAR CARD
               ================================================================ */}
-          <aside className="w-full md:w-[230px] shrink-0 bg-white rounded-xl border border-gray-200 p-3">
-            <nav className="space-y-1">
+          <aside className="w-full md:w-[230px] shrink-0 bg-white rounded-xl border border-gray-200 p-2 sm:p-3">
+            <nav className="grid grid-cols-3 md:grid-cols-1 gap-1">
               <button
                 type="button"
                 onClick={() => setActiveTab('profile')}
-                className={`w-full text-left rounded-lg px-4 py-2.5 text-base font-medium transition-colors cursor-pointer ${
+                className={`w-full text-center md:text-left rounded-lg px-2 md:px-4 py-2 md:py-2.5 text-sm md:text-base font-medium transition-colors cursor-pointer ${
                   activeTab === 'profile'
                     ? 'bg-[#2B7FFF] text-white'
                     : 'text-gray-600 hover:bg-gray-50'
@@ -221,7 +221,7 @@ export default function Settings() {
               <button
                 type="button"
                 onClick={() => setActiveTab('notifications')}
-                className={`w-full text-left rounded-lg px-4 py-2.5 text-base font-medium transition-colors cursor-pointer ${
+                className={`w-full text-center md:text-left rounded-lg px-2 md:px-4 py-2 md:py-2.5 text-sm md:text-base font-medium transition-colors cursor-pointer ${
                   activeTab === 'notifications'
                     ? 'bg-[#2B7FFF] text-white'
                     : 'text-gray-600 hover:bg-gray-50'
@@ -233,7 +233,7 @@ export default function Settings() {
               <button
                 type="button"
                 onClick={() => setActiveTab('account')}
-                className={`w-full text-left rounded-lg px-4 py-2.5 text-base font-medium transition-colors cursor-pointer ${
+                className={`w-full text-center md:text-left rounded-lg px-2 md:px-4 py-2 md:py-2.5 text-sm md:text-base font-medium transition-colors cursor-pointer ${
                   activeTab === 'account'
                     ? 'bg-[#2B7FFF] text-white'
                     : 'text-gray-600 hover:bg-gray-50'
@@ -247,7 +247,7 @@ export default function Settings() {
           {/* ================================================================
               RIGHT CONTENT CARD
               ================================================================ */}
-          <section className="flex-1 w-full bg-white rounded-xl border border-gray-200 p-6 sm:p-8">
+          <section className="flex-1 w-full bg-white rounded-xl border border-gray-200 p-5 sm:p-8">
             {/* TAB 1: PROFILE SETTINGS */}
             {activeTab === 'profile' && (
               <div>
@@ -517,11 +517,11 @@ export default function Settings() {
                     />
                   </div>
 
-                  <div className="pt-2 flex flex-wrap items-center justify-between gap-4">
+                  <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
                     <button
                       type="submit"
                       disabled={savingPassword}
-                      className="rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-6 py-2.5 text-base font-medium text-white transition-colors disabled:opacity-60 cursor-pointer"
+                      className="w-full sm:w-auto rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-6 py-2.5 text-base font-medium text-white transition-colors disabled:opacity-60 cursor-pointer"
                     >
                       {savingPassword ? 'Updating...' : 'Update Password'}
                     </button>
@@ -529,7 +529,7 @@ export default function Settings() {
                     <button
                       type="button"
                       onClick={handleSignOut}
-                      className="inline-flex items-center gap-2 rounded-lg border border-red-200 bg-white hover:bg-red-50 px-4 py-2.5 text-base font-medium text-red-600 transition-colors cursor-pointer"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-lg border border-red-200 bg-white hover:bg-red-50 px-4 py-2.5 text-base font-medium text-red-600 transition-colors cursor-pointer"
                     >
                       <LogOut className="w-4 h-4" />
                       <span>Sign Out</span>

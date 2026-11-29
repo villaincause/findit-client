@@ -182,14 +182,14 @@ export default function Notifications() {
 
   return (
     <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col justify-between">
-      <main className="w-full max-w-[820px] mx-auto px-4 sm:px-6 pt-12 pb-20">
+      <main className="w-full max-w-[820px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-14 sm:pb-20">
         {/* Header Row */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6 sm:mb-7">
           <div>
-            <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
               Notifications
             </h1>
-            <p className="text-base text-gray-500 mt-1.5">
+            <p className="text-sm sm:text-base text-gray-500 mt-1.5">
               Stay updated with your lost and found items
             </p>
           </div>
@@ -233,8 +233,8 @@ export default function Notifications() {
                   key={`pending-claim-${claim.id}`}
                   className="bg-white rounded-xl border border-gray-200 border-l-4 border-l-[#2B7FFF] p-5 sm:p-6"
                 >
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="flex items-start gap-4">
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-4">
+                    <div className="flex items-start gap-3 sm:gap-4">
                       <Bell className="w-5 h-5 text-gray-800 shrink-0 mt-0.5" />
                       <div>
                         <h2 className="text-base font-bold text-gray-900">
@@ -254,17 +254,17 @@ export default function Notifications() {
                         </p>
                       </div>
                     </div>
-                    <span className="text-xs text-gray-400 shrink-0">
+                    <span className="text-xs text-gray-400 shrink-0 pl-8 sm:pl-0">
                       {formatTimeAgo(claim.created_at)}
                     </span>
                   </div>
 
-                  <div className="mt-3.5 ml-9 rounded-lg bg-[#F9FAFB] border border-gray-200 p-3.5 text-sm text-gray-700 whitespace-pre-line">
+                  <div className="mt-3.5 sm:ml-9 rounded-lg bg-[#F9FAFB] border border-gray-200 p-3.5 text-sm text-gray-700 whitespace-pre-line">
                     {claim.private_proof}
                   </div>
 
                   {claim.proof_image_url && (
-                    <div className="mt-3 ml-9">
+                    <div className="mt-3 sm:ml-9">
                       <button
                         type="button"
                         onClick={() =>
@@ -282,7 +282,7 @@ export default function Notifications() {
                     </div>
                   )}
 
-                  <div className="mt-4 ml-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+                  <div className="mt-4 sm:ml-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
                     <input
                       type="text"
                       value={reviewNotes[claim.id] || ''}
@@ -295,7 +295,7 @@ export default function Notifications() {
                       placeholder="Optional pickup instructions or note..."
                       className="flex-1 rounded-lg border border-gray-200 bg-white px-3.5 py-2 text-sm text-gray-900 placeholder:text-gray-400 focus:border-[#2B7FFF] focus:outline-none"
                     />
-                    <div className="flex items-center gap-2">
+                    <div className="grid grid-cols-2 sm:flex items-center gap-2">
                       <button
                         type="button"
                         disabled={processingClaimId === claim.id}
@@ -349,11 +349,11 @@ export default function Notifications() {
                 <div
                   key={notif.id}
                   onClick={() => handleNotificationClick(notif)}
-                  className={`bg-white rounded-xl border border-gray-200 p-5 sm:p-6 flex items-start justify-between gap-4 transition-colors cursor-pointer hover:border-gray-300 ${
+                  className={`bg-white rounded-xl border border-gray-200 p-4 sm:p-6 flex flex-col sm:flex-row sm:items-start justify-between gap-2 sm:gap-4 transition-colors cursor-pointer hover:border-gray-300 ${
                     isUnread ? 'border-l-4 border-l-[#2B7FFF]' : ''
                   }`}
                 >
-                  <div className="flex items-start gap-4 min-w-0">
+                  <div className="flex items-start gap-3 sm:gap-4 min-w-0">
                     {renderIcon(meta.icon)}
                     <div className="min-w-0">
                       <h2 className="text-base font-bold text-gray-900">
@@ -365,7 +365,7 @@ export default function Notifications() {
                     </div>
                   </div>
 
-                  <span className="text-xs text-gray-400 shrink-0 pt-0.5">
+                  <span className="text-xs text-gray-400 shrink-0 pl-8 sm:pl-0 sm:pt-0.5">
                     {formatTimeAgo(notif.created_at)}
                   </span>
                 </div>

@@ -193,7 +193,7 @@ export default function ItemDetail() {
 
     return (
       <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col justify-between">
-        <main className="w-full max-w-[780px] mx-auto px-4 sm:px-6 pt-10 pb-20">
+        <main className="w-full max-w-[780px] mx-auto px-4 sm:px-6 pt-8 sm:pt-10 pb-14 sm:pb-20">
           <Link
             to="/found"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-500 hover:text-[#2B7FFF] mb-4 transition-colors"
@@ -202,14 +202,14 @@ export default function ItemDetail() {
             <span>Back to Found Items</span>
           </Link>
 
-          <h1 className="text-3xl font-bold text-gray-900 tracking-tight mb-6">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight mb-5 sm:mb-6">
             Claim Item
           </h1>
 
           {/* Main White Form Container */}
-          <div className="bg-white rounded-xl border border-gray-200 p-6 sm:p-8">
+          <div className="bg-white rounded-xl border border-gray-200 p-5 sm:p-8">
             {/* Inner Gray Card: Finder's Contact Information */}
-            <div className="bg-[#F8FAFC] rounded-xl p-6 mb-8">
+            <div className="bg-[#F8FAFC] rounded-xl p-4 sm:p-6 mb-6 sm:mb-8">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
                 <h2 className="text-lg font-bold text-gray-900">
                   Finder&apos;s Contact Information
@@ -538,17 +538,17 @@ export default function ItemDetail() {
                 </div>
 
                 {/* Cancel & Submit Claim Buttons */}
-                <div className="flex items-center justify-end gap-3 pt-2">
+                <div className="flex flex-col-reverse sm:flex-row sm:items-center justify-end gap-3 pt-2">
                   <Link
                     to="/found"
-                    className="rounded-lg border border-gray-200 bg-white hover:bg-gray-50 px-6 py-2.5 text-base font-medium text-gray-600 transition-colors"
+                    className="w-full sm:w-auto text-center rounded-lg border border-gray-200 bg-white hover:bg-gray-50 px-6 py-2.5 text-base font-medium text-gray-600 transition-colors"
                   >
                     Cancel
                   </Link>
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-6 py-2.5 text-base font-medium text-white transition-colors disabled:opacity-60 cursor-pointer"
+                    className="w-full sm:w-auto rounded-lg bg-[#2B7FFF] hover:bg-[#1E6CEB] px-6 py-2.5 text-base font-medium text-white transition-colors disabled:opacity-60 cursor-pointer"
                   >
                     {submitting ? 'Submitting...' : 'Submit Claim'}
                   </button>
@@ -568,27 +568,27 @@ export default function ItemDetail() {
      ============================================================================ */
   return (
     <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col justify-between">
-      <main className="w-full max-w-[760px] mx-auto px-4 sm:px-6 pt-12 pb-20">
+      <main className="w-full max-w-[760px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-14 sm:pb-20">
         <Link
           to="/lost"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-500 hover:text-[#2B7FFF] mb-5 transition-colors"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-500 hover:text-[#2B7FFF] mb-4 sm:mb-5 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to Lost Items</span>
         </Link>
 
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+        <div className="mb-6 sm:mb-8">
+          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
             Contact About Item
           </h1>
-          <p className="text-base text-gray-500 mt-1.5">
+          <p className="text-sm sm:text-base text-gray-500 mt-1.5">
             Contact the person regarding the selected item
           </p>
         </div>
 
         <div className="space-y-6">
           {/* Top Card: Selected Item Summary */}
-          <div className="bg-white rounded-xl border border-gray-200 p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+          <div className="bg-white rounded-xl border border-gray-200 p-5 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center gap-5 sm:gap-6">
             <div className="w-full sm:w-44 h-36 bg-[#D1D5DB] rounded-lg overflow-hidden flex items-center justify-center shrink-0">
               {item.image_url ? (
                 <PreviewableImage
@@ -634,7 +634,7 @@ export default function ItemDetail() {
           </div>
 
           {/* Bottom Card: Contact Information */}
-          <div className="bg-white rounded-xl border border-gray-200 p-6 sm:p-8">
+          <div className="bg-white rounded-xl border border-gray-200 p-5 sm:p-8">
             <h2 className="text-xl font-bold text-gray-900 mb-6">
               Contact Information
             </h2>

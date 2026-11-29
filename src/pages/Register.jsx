@@ -48,17 +48,17 @@ export default function Register() {
   };
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col items-center pt-16 sm:pt-20 pb-16 px-4">
-      <div className="text-center mb-7">
-        <h1 className="text-3xl font-bold text-gray-900 tracking-tight">
+    <div className="min-h-[calc(100vh-4rem)] bg-[#F9FAFB] flex flex-col items-center pt-10 sm:pt-20 pb-12 sm:pb-16 px-4">
+      <div className="text-center mb-6 sm:mb-7">
+        <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-tight">
           Create Account
         </h1>
-        <p className="text-base text-gray-500 mt-1.5">
+        <p className="text-sm sm:text-base text-gray-500 mt-1.5">
           Join FINDIT to help reconnect lost items
         </p>
       </div>
 
-      <div className="w-full max-w-[460px] bg-white rounded-xl border border-gray-200 shadow-sm p-8 sm:p-9">
+      <div className="w-full max-w-[460px] bg-white rounded-xl border border-gray-200 shadow-sm p-6 sm:p-9">
         {error && (
           <div className="mb-5 p-3 rounded-lg bg-red-50 border border-red-200 text-sm text-red-600">
             {error}
